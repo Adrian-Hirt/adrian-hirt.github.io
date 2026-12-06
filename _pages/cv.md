@@ -28,13 +28,14 @@ Work experience
 
 Skills
 ======
-* **Programming**: Ruby, JavaScript, C++, Python, Java, C#, Haskell, CSS, HTML, Sass
-* **Machine Learning**: TensorFlow, Keras, Deep Learning, Large Language Models, Retrieval Augmented Generation, Hyperparameter Optimization
-* **Tools**: Git, Docker, Kubernetes, MySQL, PostgreSQL, CI/CD Pipelines, Spark SQL, DevOps, SAML, OpenID Connect, REST, Google Cloud Platform (GCP)
+* **Programming**: Ruby, Ruby on Rails, JavaScript, C++, Python, Java, Spring, C#, Haskell, CSS, HTML, Sass
+* **AI & Machine Learning**: TensorFlow, Keras, Deep Learning, Large Language Models, LLM Agents, Software Factories, Prompt Engineering, Retrieval Augmented Generation, Hyperparameter Optimization
+* **Tools**: Git, Docker, Docker Compose, Kubernetes, MySQL, PostgreSQL, CI/CD Pipelines, Spark SQL, DevOps, SAML, OpenID Connect, OAuth2, REST, GraphQL, Kafka, Google Cloud Platform (GCP)
 * **Technical**: SaaS, Database Management, Cloud Computing, Parallel Computing, Linux Administration, Reliability Engineering, Performance Optimization, Debugging, Data Structures, Algorithms, Software Security, API development & documentation
-* **Computer Graphics**: OpenXR, OpenGL, DirectX 11, Shaders, Ray Tracing, 3D Geometry Processing, Augmented Reality, Virtual Reality, Mixed Reality Development
+* **Payments**: Payment Processing, Credit Card Integrations, Alternative Payment Methods (APMs), 3-D Secure (3DS), Strong Customer Authentication (SCA), Fraud Prevention, Chargeback Handling
+* **Computer Graphics**: OpenXR, OpenGL, DirectX 11, Shaders, Ray Tracing, 3D Geometry Processing, Augmented Reality, Virtual Reality, Mixed Reality Development, Unity, MRTK, HoloLens 2, Marching Cubes
 * **Computer Vision**: SLAM, Structure from Motion (SfM), Point Cloud Processing, Feature Extraction
-* **Other Skills**: Agile Methodologies, Leadership, Performance Optimization, Mentoring, User Experience, Project Planning, Technical Documentation, Cross-Functional Collaboration
+* **Other Skills**: Agile Methodologies, Leadership, Mentoring, User Experience, User Studies, Project Planning, Technical Documentation, Cross-Functional Collaboration
 * **Languages**: German (Native), English (C2), French (B2), Japanese (A1)
 
 ---
