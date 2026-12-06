@@ -1,0 +1,49 @@
+# Content of the Studies page (and the Research section on the home page).
+# Add `pdf: /files/<name>.pdf` or `code: <url>` to a thesis to show a link.
+
+theses:
+  - kind: "Master Thesis"
+    date: "August 2023"
+    short: "2023 · MSc"
+    title: "Improving virtual representations of environments for usage in augmented reality"
+    supervisors: "Dr. Iro Armeni & Prof. Dr. Marc Pollefeys"
+    image: /images/teaser_msc.png
+  - kind: "Bachelor Thesis"
+    date: "December 2020"
+    short: "2020 · BSc"
+    title: "Exploring OpenXR: a new standard for mixed reality"
+    supervisors: "Dr. Roi Poranne & Prof. Dr. Stelian Coros"
+    image: /images/teaser_bsc.png
+
+# Semesters are listed newest first.
+degrees:
+  - id: msc
+    label: "MSc"
+    years: "2021 — 2023"
+    semesters:
+      - name: "4th Semester"
+        classes: ["Master Thesis"]
+      - name: "3rd Semester"
+        classes: ["Computer Graphics", "Concepts of Object Oriented Programming", "Case Studies from Practice Seminar", "Semester Thesis"]
+      - name: "2nd Semester"
+        classes: ["Cloud Computing Architecture", "Shape Modeling and Geometry Processing", "Advanced Systems Lab", "History II: Global (Anti-imperialism and decolonization, 1919-1975)"]
+      - name: "1st Semester"
+        classes: ["Information Security Lab", "Mixed Reality Lab", "Big Data", "Data Management Systems"]
+  - id: bsc
+    label: "BSc"
+    years: "2016 — 2020"
+    semesters:
+      - name: "7th Semester"
+        classes: ["Compiler Design", "Visual Computing", "Basics of Air Transport (Aviation I)"]
+      - name: "6th Semester"
+        classes: ["Introduction to Machine Learning", "Rigorous Software Engineering", "Case Studies from Practice", "Japanese A1.2"]
+      - name: "5th Semester"
+        classes: ["Computer Systems", "Applied Computer Architecture", "Seminar on Software Engineering"]
+      - name: "4th Semester"
+        classes: ["Formal Methods and Functional Programming", "Computer Networks", "Data Modelling and Databases", "Probability & Statistics", "Discovering Management"]
+      - name: "3rd Semester"
+        classes: ["Theoretical Informatics", "Numerical Methods for Computational Science and Engineering", "Systems Programming and Computer Architecture", "Calculus II", "History I: Europe (from 1815 - 1992)"]
+      - name: "2nd Semester"
+        classes: ["Parallel Programming", "Design of Digital Circuits", "Algorithms & Probability", "Calculus I"]
+      - name: "1st Semester"
+        classes: ["Introduction to Programming", "Algorithms & Datastructures", "Linear Algebra", "Discrete Mathematics", "Japanese A1.1"]

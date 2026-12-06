@@ -4,6 +4,14 @@ excerpt: "L4N is a Ruby on Rails-based platform designed to simplify event manag
 collection: projects
 daterange: "11/2020 - 12/2026"
 orderkey: 2
+tagline: "An open-source event platform for LAN parties, powering one of Switzerland's largest."
+status: "Done"
+kind: "Side project"
+group: "side"
+tags: ["Ruby on Rails", "AGPL-3.0"]
+links:
+  - { label: "GitHub", url: "https://github.com/Adrian-Hirt/l4n" }
+  - { label: "GECo website", url: "https://geco.ethz.ch" }
 ---
 
 **Event management platform**

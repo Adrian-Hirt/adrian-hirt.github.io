@@ -1,0 +1,38 @@
+name: Build check
+
+# Builds the site with the same gems GitHub Pages uses, so a broken
+# layout or include shows up on a pull request before it reaches main.
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build
+        run: bundle exec jekyll build --strict_front_matter --trace
+        env:
+          JEKYLL_ENV: production
+      - name: Check that key pages and files exist
+        run: |
+          for f in index.html projects/index.html cv/index.html studies/index.html resources/index.html 404.html \
+                   projects/tandem/index.html assets/css/main.css assets/js/contours.js \
+                   files/linalg_adrian_hirt.pdf images/teaser_msc.png; do
+            test -f "_site/$f" || { echo "missing: $f"; exit 1; }
+          done
+          if grep -rIl --include='*.html' -i 'mailto:' _site; then echo "email link found"; exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          retention-days: 7

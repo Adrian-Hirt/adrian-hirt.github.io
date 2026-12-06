@@ -1,25 +1,40 @@
 ---
 permalink: /projects/
 title: "Projects"
-author_profile: true
+kicker: "02 · Projects"
+lead: "Things I build outside work, from rendering engines to agent factories. Most of them overlap; that's the fun part."
+seed: 3.1
 redirect_from:
   - /projects
   - /projects.html
 ---
+{%- assign projects = site.projects | sort: "orderkey" -%}
+<div class="chips" role="group" aria-label="Filter projects" data-filter hidden>
+  <button type="button" class="chip" data-filter-value="all" aria-pressed="true">All</button>
+  <button type="button" class="chip" data-filter-value="active" aria-pressed="false">Active</button>
+  <button type="button" class="chip" data-filter-value="side" aria-pressed="false">Side projects</button>
+  <button type="button" class="chip" data-filter-value="eth" aria-pressed="false">From ETH</button>
+</div>
 
-{% include base_path %}
-
-{% assign projects = site.projects | sort: 'orderkey' %}
-
-{% for post in projects %}
-  {% include archive-single.html %}
-{% endfor %}
-
-
-<!--
-
-## XRe
-
-XRe is a small XR engine I develop, using OpenXR and DirectX 11, to get some experience
-with XR development, try out some ideas and just have fun programming. You can find the code
-on the [XRe github repo](https://github.com/Adrian-Hirt/XRe). -->
+{%- for p in projects %}
+<article class="pj" data-tags="{% if p.status == 'Active' %}active {% endif %}{{ p.group }}">
+  <a class="pj__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {%- if p.image %}
+    <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+    {%- else %}
+    <span class="pj__placeholder">{{ p.title }}</span>
+    {%- endif %}
+  </a>
+  <div class="pj__body">
+    <p class="pj__meta"><span>{{ p.daterange }}</span><span class="{% if p.status == 'Active' %}is-active{% endif %}">● {{ p.status }}</span><span>{{ p.kind }}</span></p>
+    <h2 class="pj__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+    <p class="pj__text">{{ p.excerpt | strip_html }}</p>
+    {%- if p.tags %}
+    <ul class="tags" aria-label="Stack">
+      {%- for t in p.tags %}<li>{{ t }}</li>{% endfor -%}
+    </ul>
+    {%- endif %}
+    <a class="link-accent" href="{{ p.url | relative_url }}">Read more →</a>
+  </div>
+</article>
+{%- endfor %}

@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{%- capture kicker -%}Projects / {{ page.title }} · {{ page.daterange }}{%- endcapture -%}
+{% include contour-head.html size="band" kicker=kicker title=page.title lead=page.tagline seed=3.1 %}
+<main id="main" class="wrap main project">
+  <aside class="facts" aria-label="Project facts">
+    <a class="facts__back" href="{{ '/projects/' | relative_url }}">← All projects</a>
+    <div>
+      <p class="facts__label">Status</p>
+      <p class="{% if page.status == 'Active' %}is-active{% endif %}">● {{ page.status }}</p>
+    </div>
+    <div>
+      <p class="facts__label">Type</p>
+      <p>{{ page.kind }}</p>
+    </div>
+    {%- if page.tags %}
+    <div>
+      <p class="facts__label">Stack</p>
+      <p>{{ page.tags | join: " · " }}</p>
+    </div>
+    {%- endif %}
+    {%- if page.links %}
+    <div>
+      <p class="facts__label">Links</p>
+      {%- for l in page.links %}
+      <a class="facts__link" href="{{ l.url }}">{{ l.label }} ↗</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </aside>
+
+  <article class="project__body prose">
+    {{ content }}
+
+    {%- assign projects = site.projects | sort: "orderkey" -%}
+    {%- for p in projects -%}
+      {%- if p.url == page.url -%}
+        {%- assign next_index = forloop.index -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if next_index >= projects.size -%}{%- assign next_index = 0 -%}{%- endif -%}
+    {%- assign next = projects[next_index] %}
+    <nav class="project__nav" aria-label="More projects">
+      <a href="{{ '/projects/' | relative_url }}">← All projects</a>
+      <a class="project__next" href="{{ next.url | relative_url }}">Next: {{ next.title }} →</a>
+    </nav>
+  </article>
+</main>

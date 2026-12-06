@@ -4,6 +4,12 @@ excerpt: "A mixed reality application for sculpting voxelized building models us
 daterange: "09/2021 - 01/2022"
 collection: projects
 orderkey: 4
+tagline: "Sculpting voxelised building models with your hands on HoloLens 2."
+status: "Done"
+kind: "ETH project"
+group: "eth"
+tags: ["Unity", "MRTK", "Marching Cubes", "HoloLens 2"]
+image: "/images/projects/mr_sculpting_1.jpg"
 ---
 
 **A Hands-On Approach to Virtual Architecture**

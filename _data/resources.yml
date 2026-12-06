@@ -1,0 +1,25 @@
+# Content of the Resources page.
+groups:
+  - title: "Exam notes"
+    items:
+      - { title: "Linear Algebra", lang: "DE", file: "/files/linalg_adrian_hirt.pdf" }
+      - { title: "Discrete Mathematics", lang: "DE", file: "/files/disk_math_adrian_hirt.pdf" }
+      - { title: "Numerik", lang: "EN", file: "/files/numerik_adrian_hirt.pdf" }
+      - { title: "Visual Computing", lang: "EN", file: "/files/visual_computing_adrian_hirt.pdf" }
+      - { title: "Compiler Design", lang: "EN", file: "/files/compiler_adrian_hirt.pdf" }
+  - title: "Summaries & texts"
+    items:
+      - { title: "Machine Learning: Generative Modeling", lang: "EN", file: "/files/generative_modeling.pdf" }
+      - { title: "Machine Learning: Gaussian Mixture Models", lang: "EN", file: "/files/gaussian_mixture_models.pdf" }
+      - { title: "Machine Learning: Generative Adversarial Networks", lang: "EN", file: "/files/generative_adversarial_networks.pdf" }
+      - { title: "Algorithms & Datastructures", lang: "DE", file: "/files/ad_adrian_hirt.pdf" }
+      - { title: "Computer Graphics", lang: "EN", file: "/files/computer_graphics_adrian_hirt.pdf" }
+      - { title: "Cloud Computing Architecture", lang: "EN", file: "/files/cloud_computing_adrian_hirt.pdf" }
+
+tools:
+  - title: "SPCA-Docker"
+    text: "A Debian Docker image, preconfigured with the tools for the SPCA class."
+    url: "https://github.com/Adrian-Hirt/SPCA-Docker"
+  - title: "dmdb_psql"
+    text: "Docker Compose with PostgreSQL and pgAdmin 4 for the Databases class."
+    url: "https://github.com/Adrian-Hirt/dmdb_psql"

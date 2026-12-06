@@ -4,6 +4,14 @@ excerpt: "Harnessing the power of OpenXR and DirectX11, XRe provides a robust fo
 collection: projects
 daterange: "06/2022 - Today"
 orderkey: 1
+tagline: "A small XR engine built from scratch on OpenXR and DirectX 11."
+status: "Active"
+kind: "Side project"
+group: "side"
+tags: ["C++", "OpenXR", "DirectX 11"]
+image: "/images/projects/xre_screenshot_mr_portal_1.png"
+links:
+  - { label: "GitHub", url: "https://github.com/Adrian-Hirt/xre" }
 ---
 
 **A Work-in-Progress XR Engine Built on OpenXR and DirectX11**

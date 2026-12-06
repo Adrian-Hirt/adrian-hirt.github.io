@@ -1,21 +1,12 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-
+# Links in the site header, in order.
 main:
   - title: "Home"
     url: /
-
-  - title: "CV"
-    url: /cv/
-
   - title: "Projects"
     url: /projects/
-
-  - title: "Resources"
-    url: /resources/
-
+  - title: "CV"
+    url: /cv/
   - title: "Studies"
     url: /studies/
+  - title: "Resources"
+    url: /resources/

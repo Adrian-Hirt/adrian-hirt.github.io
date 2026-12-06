@@ -4,6 +4,14 @@ excerpt: "Tandem is a multiplayer software factory in the cloud: plans, issues a
 collection: projects
 daterange: "10/2026 - Today"
 orderkey: 0
+tagline: "A multiplayer software factory where coding agents build and the team steers at the gates."
+status: "Active"
+kind: "Side project"
+group: "side"
+tags: ["Claude Code", "Codex", "Docker", "Postgres", "Self-hosted"]
+image: "/images/projects/tandem_session_modes.png"
+links:
+  - { label: "tandem.hirt.it", url: "https://tandem.hirt.it/" }
 ---
 
 **A multiplayer software factory for teams working with coding agents**
@@ -24,17 +32,14 @@ Visit the project page at [tandem.hirt.it](https://tandem.hirt.it/).
 
 ### Screenshots
 
-<img src="{{"/images/projects/tandem_plan.png" | relative_url }}" alt="A plan in Tandem" style="display: block;">
-*A plan broken down into tasks, each with its own implementer, verifier and cost, next to the merge queue and the budget of the plan.*
+<img src="{{"/images/projects/tandem_session_modes.png" | relative_url }}" alt="Tandem session in three views: chat with the agent, the code editor, and designer mode on the running app" style="display: block;">
+*One session, three ways to work: chat with the agent, read the code, or point at the running app.*
 
-<img src="{{"/images/projects/tandem_session.png" | relative_url }}" alt="A session in Tandem" style="display: block;">
-*A session shared by the whole team. Anyone in the session can prompt the agent and approve or deny its requests.*
+<img src="{{"/images/projects/tandem_collaboration.png" | relative_url }}" alt="Teammates sharing a Tandem session with a shared terminal and an approval request" style="display: block;">
+*Working on it together: teammates share the agent, the terminal and the approvals.*
 
-<img src="{{"/images/projects/tandem_team.png" | relative_url }}" alt="Subtasks in Tandem" style="display: block;">
-*A lead session splitting a feature into subtasks that run in parallel, with the ones that need a human flagged.*
+<img src="{{"/images/projects/tandem_plan_build.png" | relative_url }}" alt="A Tandem plan with tasks, a merge queue and a budget" style="display: block;">
+*A plan, built by agents: tasks run in parallel, get verified and land through a merge queue.*
 
-<img src="{{"/images/projects/tandem_changes.png" | relative_url }}" alt="Reviewing changes in Tandem" style="display: block;">
-*The diff, the pull request and its checks sit next to the conversation, so changes can be reviewed and committed without leaving the session.*
-
-<img src="{{"/images/projects/tandem_mobile.png" | relative_url }}" alt="Tandem on a phone" style="display: block; max-width: 320px;">
-*The progress of a plan on a phone.*
+<img src="{{"/images/projects/tandem_repo_memory.png" | relative_url }}" alt="The repository memory page in Tandem" style="display: block;">
+*Agents that remember the repo, and a nightly dream that tidies what they learned.*

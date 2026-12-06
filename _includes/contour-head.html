@@ -1,0 +1,35 @@
+{%- comment -%}
+  Site header with the animated contour map.
+  Params: size ("hero" | "band"), kicker, title, lead, seed (number, changes the terrain).
+{%- endcomment -%}
+{%- assign size = include.size | default: "band" -%}
+<header class="ch ch--{{ size }}">
+  <canvas data-contours data-seed="{{ include.seed | default: 0 }}" aria-hidden="true"></canvas>
+  <div class="ch__inner wrap">
+    <div class="ch__top">
+      <a class="ch__brand" href="{{ '/' | relative_url }}">hirt.it</a>
+      <nav class="ch__nav" aria-label="Main">
+        {%- for item in site.data.navigation.main -%}
+          {%- if item.url == "/" -%}
+            {%- if page.url == "/" -%}{%- assign current = true -%}{%- else -%}{%- assign current = false -%}{%- endif -%}
+          {%- else -%}
+            {%- assign prefix = page.url | slice: 0, item.url.size -%}
+            {%- if prefix == item.url -%}{%- assign current = true -%}{%- else -%}{%- assign current = false -%}{%- endif -%}
+          {%- endif %}
+        <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+    <div class="ch__bottom">
+      {%- if size == "hero" %}
+      <p class="ch__kicker">47.37° N · 8.54° E · <span data-elevation>408 m</span></p>
+      {%- elsif include.kicker %}
+      <p class="ch__kicker">{{ include.kicker }}</p>
+      {%- endif %}
+      <h1 class="ch__title">{{ include.title }}</h1>
+      {%- if include.lead %}
+      <p class="ch__lead">{{ include.lead }}</p>
+      {%- endif %}
+    </div>
+  </div>
+</header>
