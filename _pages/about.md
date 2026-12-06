@@ -6,8 +6,8 @@ lead: "Software engineer in Zürich. Payments at GetYourGuide, graphics and agen
 intro:
   - label: "Now"
     text: "Software Engineer at <strong>GetYourGuide</strong> since 2025, working on payments."
-  - label: "Before"
-    text: "Seven years at <strong>Sitrox AG</strong>, most of them alongside my studies."
+  - label: "Since 2018"
+    text: "Software engineer since September 2018. The first six and a half years at <strong>Sitrox AG</strong>, most of them alongside my studies."
   - label: "Studied"
     text: "BSc and MSc in Computer Science at <strong>ETH Zürich</strong>, focused on data management and computer graphics."
   - label: "Off hours"
