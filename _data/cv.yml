@@ -1,0 +1,65 @@
+# Content of the CV page. Add a `text:` line to any entry to show a description under it.
+
+experience:
+  - years: "05/2025 — now"
+    role: "Software Engineer"
+    org: "GetYourGuide"
+  - years: "09/2023 — 04/2025"
+    role: "Senior Software Engineer"
+    org: "Sitrox AG"
+  - years: "09/2018 — 09/2023"
+    role: "Software Engineer"
+    org: "Sitrox AG"
+
+education:
+  - years: "2021 — 2023"
+    role: "MSc ETH Computer Science"
+    org: "ETH Zürich"
+    text: "Thesis: Improving virtual representations of environments for usage in augmented reality."
+  - years: "2016 — 2020"
+    role: "BSc ETH Computer Science"
+    org: "ETH Zürich"
+    text: "Thesis: Exploring OpenXR, a new standard for mixed reality."
+
+skills:
+  - label: "Programming"
+    items: "Ruby, Ruby on Rails, JavaScript, C++, Python, Java, Spring, C#, Haskell, CSS, HTML, Sass"
+  - label: "AI & ML"
+    items: "TensorFlow, Keras, Deep Learning, Large Language Models, LLM Agents, Software Factories, Prompt Engineering, Retrieval Augmented Generation, Hyperparameter Optimization"
+  - label: "Tools"
+    items: "Git, Docker, Docker Compose, Kubernetes, MySQL, PostgreSQL, CI/CD Pipelines, Spark SQL, DevOps, SAML, OpenID Connect, OAuth2, REST, GraphQL, Kafka, Google Cloud Platform (GCP)"
+  - label: "Technical"
+    items: "SaaS, Database Management, Cloud Computing, Parallel Computing, Linux Administration, Reliability Engineering, Performance Optimization, Debugging, Data Structures, Algorithms, Software Security, API development & documentation"
+  - label: "Payments"
+    items: "Payment Processing, Credit Card Integrations, Alternative Payment Methods (APMs), 3-D Secure (3DS), Strong Customer Authentication (SCA), Fraud Prevention, Chargeback Handling"
+  - label: "Computer Graphics"
+    items: "OpenXR, OpenGL, DirectX 11, Shaders, Ray Tracing, 3D Geometry Processing, Augmented Reality, Virtual Reality, Mixed Reality Development, Unity, MRTK, HoloLens 2, Marching Cubes"
+  - label: "Computer Vision"
+    items: "SLAM, Structure from Motion (SfM), Point Cloud Processing, Feature Extraction"
+  - label: "Other"
+    items: "Agile Methodologies, Leadership, Mentoring, User Experience, User Studies, Project Planning, Technical Documentation, Cross-Functional Collaboration"
+
+languages:
+  - name: "German"
+    level: "Native"
+    strength: 4
+  - name: "English"
+    level: "C2"
+    strength: 4
+  - name: "French"
+    level: "B2"
+    strength: 3
+  - name: "Japanese"
+    level: "A1"
+    strength: 1
+
+volunteering:
+  - years: "10/2016 — 07/2023"
+    role: "Board Member & Full Stack Developer"
+    org: "VSETH GECo"
+  - years: "03/2017 — 08/2018"
+    role: "Member of the Department Conference"
+    org: "ETH Zürich, Department of Computer Science"
+  - years: "10/2016 — 09/2018"
+    role: "Member of Committee \"NachKomm\""
+    org: "VIS (Association of Computer Science Students)"

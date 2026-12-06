@@ -4,6 +4,14 @@ excerpt: "Tandem is a multiplayer software factory in the cloud: plans, issues a
 collection: projects
 daterange: "10/2026 - Today"
 orderkey: 0
+tagline: "A multiplayer software factory where coding agents build and the team steers at the gates."
+status: "Active"
+kind: "Side project"
+group: "side"
+tags: ["Claude Code", "Codex", "Docker", "Postgres", "Self-hosted"]
+image: "/images/projects/tandem_plan.png"
+links:
+  - { label: "tandem.hirt.it", url: "https://tandem.hirt.it/" }
 ---
 
 **A multiplayer software factory for teams working with coding agents**

@@ -1,0 +1,51 @@
+// Markdown content (home "About", project pages)
+.prose {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #2C3A35;
+
+  > * + * { margin-top: 16px; }
+
+  h2, h3 {
+    color: var(--ink);
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  h2 { font-size: 34px; margin-top: 44px; }
+  h3 { font-size: 28px; margin-top: 40px; }
+
+  strong { color: var(--ink); font-weight: 600; }
+  a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+  a:hover { color: var(--accent); }
+
+  ul, ol { padding-left: 22px; }
+  li + li { margin-top: 8px; }
+  li::marker { color: var(--accent); }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.85em;
+    background: var(--panel);
+    padding: 1px 5px;
+  }
+
+  img {
+    margin-top: 32px;
+    border: 1px solid var(--ink);
+    background: var(--panel);
+  }
+  // Captions: an italic line right after a screenshot
+  img + em, img + br + em, p > em:only-child {
+    display: block;
+    margin-top: 10px;
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+}
+
+.sec__body.prose { font-size: 19px; }
+.sec__body.prose > p:first-child { margin-top: 0; }

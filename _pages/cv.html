@@ -1,0 +1,87 @@
+---
+title: "CV"
+permalink: /cv/
+kicker: "03 · Curriculum vitae"
+lead: "Backend engineering with a background in data management, computer graphics and payments."
+seed: 5.7
+redirect_from:
+  - /resume
+  - /cv
+  - /cv.html
+---
+{%- assign cv = site.data.cv -%}
+{%- if site.cv_pdf %}
+<div class="actions">
+  <a class="btn" href="{{ site.cv_pdf | relative_url }}">Download PDF ↓</a>
+</div>
+{%- endif %}
+
+<section class="sec">
+  <h2 class="sec__label">Experience</h2>
+  <div class="sec__body">
+    {%- for e in cv.experience %}
+    <div class="row">
+      <span class="row__year">{{ e.years }}</span>
+      <span class="row__main">
+        <span class="row__title row__title--sm">{{ e.role }} · <strong>{{ e.org }}</strong></span>
+        {%- if e.text %}<span class="row__text">{{ e.text }}</span>{% endif %}
+      </span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="sec__label">Education</h2>
+  <div class="sec__body">
+    {%- for e in cv.education %}
+    <div class="row">
+      <span class="row__year">{{ e.years }}</span>
+      <span class="row__main">
+        <span class="row__title row__title--sm">{{ e.role }} · <strong>{{ e.org }}</strong></span>
+        {%- if e.text %}<span class="row__text">{{ e.text }}</span>{% endif %}
+      </span>
+    </div>
+    {%- endfor %}
+    <a class="link-accent" href="{{ '/studies/' | relative_url }}">Theses and all classes →</a>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="sec__label">Skills</h2>
+  <div class="sec__body">
+    {%- for s in cv.skills %}
+    <div class="row row--tight">
+      <span class="row__year">{{ s.label }}</span>
+      <span class="row__main row__text">{{ s.items }}</span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="sec__label">Languages</h2>
+  <div class="sec__body langs">
+    {%- for l in cv.languages %}
+    <div class="langs__item langs__item--{{ l.strength }}">
+      <p class="langs__name">{{ l.name }}</p>
+      <p class="langs__level">{{ l.level }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="sec__label">Volunteering</h2>
+  <div class="sec__body">
+    {%- for e in cv.volunteering %}
+    <div class="row">
+      <span class="row__year">{{ e.years }}</span>
+      <span class="row__main">
+        <span class="row__title row__title--sm">{{ e.role }}</span>
+        <span class="row__text">{{ e.org }}</span>
+      </span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>

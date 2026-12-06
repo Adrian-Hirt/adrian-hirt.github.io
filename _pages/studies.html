@@ -1,0 +1,58 @@
+---
+title: "Studies"
+permalink: /studies/
+kicker: "04 · ETH Zürich, 2016 — 2023"
+lead: "A BSc and MSc in Computer Science at ETH Zürich, with two theses on mixed reality."
+seed: 8.2
+redirect_from:
+  - /studies
+  - /studies.html
+---
+{%- assign st = site.data.studies -%}
+<section class="sec sec--first">
+  <h2 class="sec__label">Theses</h2>
+  <div class="sec__body">
+    <div class="cards">
+      {%- for t in st.theses %}
+      <article class="card">
+        <img class="card__img" src="{{ t.image | relative_url }}" alt="Teaser image for the {{ t.kind | downcase }}" loading="lazy">
+        <div class="card__body">
+          <p class="card__kicker">{{ t.kind }} · {{ t.date }}</p>
+          <h3 class="card__title">{{ t.title }}</h3>
+          <p class="card__text">Supervised by {{ t.supervisors }}.</p>
+          {%- if t.pdf %}<a class="link-accent" href="{{ t.pdf | relative_url }}">Read the thesis (PDF) →</a>{% endif %}
+          {%- if t.code %}<a class="link-accent" href="{{ t.code }}">Code on GitHub ↗</a>{% endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    <p class="note">Interested in either thesis or in OpenXR? <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">Get in touch on LinkedIn</a>. Notes for many of the classes below are on the <a href="{{ '/resources/' | relative_url }}">Resources</a> page.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2 class="sec__label">Classes</h2>
+  <div class="sec__body">
+    <div class="chips" role="group" aria-label="Degree" data-degree-toggle hidden>
+      {%- for d in st.degrees %}
+      <button type="button" class="chip" data-degree="{{ d.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ d.label }} · {{ d.semesters.size }} semesters</button>
+      {%- endfor %}
+    </div>
+    {%- for d in st.degrees %}
+    <div class="degree" data-degree-panel="{{ d.id }}">
+      <h3 class="degree__title">{{ d.label }} <span>{{ d.years }}</span></h3>
+      {%- for s in d.semesters %}
+      <details class="sem"{% if forloop.first and d.id == "msc" %} open{% endif %}>
+        <summary>
+          <span class="sem__name">{{ s.name }}</span>
+          <span class="sem__summary">{{ s.classes | slice: 0, 2 | join: ", " }}{% if s.classes.size > 2 %} <span class="sem__more">+{{ s.classes.size | minus: 2 }}</span>{% endif %}</span>
+        </summary>
+        <ul>
+          {%- for c in s.classes %}<li>{{ c }}</li>{% endfor -%}
+        </ul>
+      </details>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>

@@ -4,6 +4,12 @@ excerpt: "Enhancing wayfinding with mixed reality technology using Unity & Holol
 daterange: "09/2022 - 02/2023"
 collection: projects
 orderkey: 3
+tagline: "Mixed-reality wayfinding on HoloLens 2 that can avoid stairs."
+status: "Done"
+kind: "ETH semester project"
+group: "eth"
+tags: ["Unity", "MRTK", "HoloLens 2"]
+image: "/images/projects/ar_nav.jpg"
 ---
 
 **Enhancing Wayfinding with Mixed Reality Technology**

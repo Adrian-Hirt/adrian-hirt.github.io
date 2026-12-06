@@ -1,0 +1,42 @@
+---
+title: "Resources"
+permalink: /resources/
+kicker: "05 · Free to use"
+lead: "Exam notes, summaries and small tools from my ETH years."
+seed: 11.4
+redirect_from:
+  - /resources
+  - /resources.html
+---
+{%- assign r = site.data.resources -%}
+<p class="note note--top">The summaries and exam notes may contain errors and are provided as they are. You may use them freely, but I encourage you to make your own: writing a summary is a great way to study!</p>
+
+{%- for g in r.groups %}
+<section class="sec{% if forloop.first %} sec--first{% endif %}">
+  <h2 class="sec__label">{{ g.title }}</h2>
+  <div class="sec__body">
+    {%- for it in g.items %}
+    <a class="dl" href="{{ it.file | relative_url }}">
+      <span class="dl__title">{{ it.title }}</span>
+      <span class="dl__lang" title="{% if it.lang == 'DE' %}German{% else %}English{% endif %}">{{ it.lang }}</span>
+      <span class="dl__type">PDF ↓</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}
+
+<section class="sec">
+  <h2 class="sec__label">Tools</h2>
+  <div class="sec__body cards">
+    {%- for t in r.tools %}
+    <a class="card card--link" href="{{ t.url }}">
+      <span class="card__kicker card__kicker--muted">GitHub ↗</span>
+      <span class="card__title">{{ t.title }}</span>
+      <span class="card__text">{{ t.text }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<p class="note">Unless stated otherwise, these resources are licensed under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.</p>

@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{% include contour-head.html size="hero" title=site.author.name lead=page.lead seed=0 %}
+<main id="main" class="wrap main">
+
+  {%- if page.intro %}
+  <section class="intro" aria-label="At a glance">
+    {%- for block in page.intro %}
+    <div class="intro__item">
+      <h2 class="intro__label">{{ block.label }}</h2>
+      <p>{{ block.text }}</p>
+    </div>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+
+  <section class="sec">
+    <h2 class="sec__label">About</h2>
+    <div class="sec__body prose">
+      {{ content }}
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec__label">Selected projects</h2>
+    <div class="sec__body">
+      {%- assign projects = site.projects | sort: "orderkey" -%}
+      {%- for p in projects limit: 3 %}
+      <a class="row row--link" href="{{ p.url | relative_url }}">
+        <span class="row__year">{{ p.daterange }}</span>
+        <span class="row__main">
+          <span class="row__title">{{ p.title }}</span>
+          <span class="row__text">{{ p.tagline | default: p.excerpt | strip_html }}</span>
+        </span>
+      </a>
+      {%- endfor %}
+      <a class="link-accent" href="{{ '/projects/' | relative_url }}">All projects →</a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec__label">Research</h2>
+    <div class="sec__body">
+      {%- for t in site.data.studies.theses %}
+      <a class="row row--link" href="{{ '/studies/' | relative_url }}">
+        <span class="row__year">{{ t.short }}</span>
+        <span class="row__main"><span class="row__title row__title--sm">{{ t.title }}</span></span>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec__label">Free notes</h2>
+    <div class="sec__body sec__split">
+      <p class="sec__big">Exam notes and summaries from my ETH years, from linear algebra to compiler design. Free to use, errors included.</p>
+      <a class="btn" href="{{ '/resources/' | relative_url }}">Browse resources →</a>
+    </div>
+  </section>
+</main>
