@@ -30,6 +30,23 @@
     padding: 1px 5px;
   }
 
+  // Code blocks: one panel for the whole block, not a background per line
+  pre {
+    margin: 0;
+    padding: 16px 20px;
+    overflow-x: auto;
+    background: var(--panel);
+    font-family: var(--mono);
+    font-size: 15px;
+    line-height: 1.6;
+
+    code {
+      font-size: inherit;
+      background: none;
+      padding: 0;
+    }
+  }
+
   img {
     margin-top: 32px;
     border: 1px solid var(--ink);
