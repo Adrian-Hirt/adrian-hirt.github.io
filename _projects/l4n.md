@@ -3,7 +3,7 @@ title: "L4N"
 excerpt: "L4N is a Ruby on Rails-based platform designed to simplify event management with customizable features, robust security, and a user-friendly interface."
 collection: projects
 daterange: "11/2020 - 12/2026"
-orderkey: 2
+orderkey: 3
 tagline: "An open-source event platform for LAN parties, powering one of Switzerland's largest."
 status: "Done"
 kind: "Side project"

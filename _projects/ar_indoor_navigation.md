@@ -3,7 +3,7 @@ title: "AR indoor navigation"
 excerpt: "Enhancing wayfinding with mixed reality technology using Unity & Hololens 2."
 daterange: "09/2022 - 02/2023"
 collection: projects
-orderkey: 3
+orderkey: 4
 tagline: "Mixed-reality wayfinding on HoloLens 2 that can avoid stairs."
 status: "Done"
 kind: "ETH semester project"

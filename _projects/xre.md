@@ -3,7 +3,7 @@ title: "XRe"
 excerpt: "Harnessing the power of OpenXR and DirectX11, XRe provides a robust foundation for rendering 3D models, tracking movement, and creating interactive virtual experiences, ensuring seamless compatibility across various XR devices."
 collection: projects
 daterange: "06/2022 - Today"
-orderkey: 1
+orderkey: 2
 tagline: "A small XR engine built from scratch on OpenXR and DirectX 11."
 status: "Active"
 kind: "Side project"
